@@ -1,6 +1,6 @@
 # Brigido Studio: public site
 
-Public website of Brigido Studio and its Android game **Eternal Assault: Tower Defense** by Brigido Studio,
+Public website of Brigido Studio and its Android game **Eternal Assault: Tower Defense**,
 served with GitHub Pages at https://codebybrigido.github.io/:
 
 - `index.html`: home page with links.
