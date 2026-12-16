@@ -3,34 +3,43 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Eternal Assault: Tower Defense</title>
-  <meta name="description" content="Eternal Assault, a tower defense game for Android by Brigido Studio." />
-  <link rel="icon" href="icon.png" />
+  <title>Brigido's Studio</title>
+  <meta name="description" content="Brigido's Studio makes mobile games for Android." />
+  <link rel="icon" href="logo.svg" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <header>
     <div class="wrap">
-      <a href="./"><img src="icon.png" alt="Eternal Assault icon" /></a>
+      <a href="./"><img src="logo.svg" alt="Brigido's Studio logo" /></a>
       <div>
-        <h1><a href="./">Eternal Assault</a></h1>
-        <p>One tower, one hero, endless hordes.</p>
+        <h1><a href="./">Brigido's Studio</a></h1>
+        <p>Mobile games for Android.</p>
       </div>
     </div>
   </header>
   <main class="wrap">
-    <h1>Eternal Assault: Tower Defense</h1>
-    <p class="meta">A tower defense game for Android by Brigido Studio.</p>
-    <p>
-      Defend a single tower against endless hordes. Pick a hero, draft new skills every level
-      and hold the line across 70 campaign stages and an endless mode.
-    </p>
-    <div class="cards">
-      <a class="card" href="privacy-policy.html"><b>Privacy Policy</b><span>What information the game uses and why.</span></a>
-      <a class="card" href="terms.html"><b>Terms of Use</b><span>The rules for playing Eternal Assault.</span></a>
-      <a class="card" href="mailto:eng.brigido@gmail.com"><b>Contact</b><span>eng.brigido@gmail.com</span></a>
+    <h1>Our games</h1>
+    <p class="meta">Each game page has its privacy policy and terms of use.</p>
+    <!-- One .game card per title; each game lives in its own folder with index.html,
+         privacy-policy.html and terms.html (copy eternal-assault/ as the template). -->
+    <div class="games">
+      <a class="game" href="eternal-assault/">
+        <img src="eternal-assault/icon.png" alt="Eternal Assault icon" />
+        <div>
+          <b>Eternal Assault: Tower Defense</b>
+          <span>One tower, one hero, endless hordes.</span>
+          <em class="tag">Coming soon to Google Play</em>
+        </div>
+      </a>
+      <div class="game soon">
+        <div class="ph">?</div>
+        <div><b>More games</b><span>New titles are on the way.</span></div>
+      </div>
     </div>
+    <h2>Contact</h2>
+    <p><a href="mailto:eng.brigido@gmail.com">eng.brigido@gmail.com</a></p>
   </main>
-  <footer>© 2026 Brigido Studio · <a href="./">Home</a> · <a href="privacy-policy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a></footer>
+  <footer>© 2026 Brigido's Studio</footer>
 </body>
 </html>

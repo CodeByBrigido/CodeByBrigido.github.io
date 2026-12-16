@@ -1,13 +1,17 @@
-# Brigido Studio: public site
+# Brigido's Studio: public site
 
-Public website of Brigido Studio and its Android game **Eternal Assault: Tower Defense**,
-served with GitHub Pages at https://codebybrigido.github.io/:
+Public website of Brigido's Studio, served with GitHub Pages at https://codebybrigido.github.io/.
 
-- `index.html`: home page with links.
-- `privacy-policy.html`: privacy policy (linked from the Google Play listing).
-- `terms.html`: terms of use.
-- `app-ads.txt` (once AdMob is set up): authorised ad sellers; it must stay at the site root.
+- `index.html`: the studio home page, with a card for each game.
+- `<game>/`: one folder per game, with its `index.html`, `privacy-policy.html` and
+  `terms.html` (linked from that game's Google Play listing). For a new game, copy
+  `eternal-assault/` and add a card on the home page.
+  - `eternal-assault/`: **Eternal Assault: Tower Defense**
+    (https://codebybrigido.github.io/eternal-assault/privacy-policy.html).
+- `app-ads.txt` (once AdMob is set up): authorised ad sellers for every game of the studio. It
+  must stay at the site root, which is the developer website in Play Console.
+- `style.css` and `logo.svg`: shared by every page.
 
-Plain static HTML with a shared `style.css`; no build step. Update the "Last updated" date
-when a page changes. The privacy policy must be updated before the game ships anything that
-collects data (ads, purchases, analytics).
+Plain static HTML; no build step. Update a page's "Last updated" date when it changes. A game's
+privacy policy must be updated before that game ships anything that collects data (ads,
+purchases, analytics).
