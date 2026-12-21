@@ -14,6 +14,8 @@ Public website of Brigido's Studio, served with GitHub Pages at https://codebybr
     (https://codebybrigido.github.io/gunmunch/privacy-policy.html).
   - `downtown-runner/`: **Downtown Runner**
     (https://codebybrigido.github.io/downtown-runner/privacy-policy.html).
+  - `hero-rampage/`: **Hero Rampage**
+    (https://codebybrigido.github.io/hero-rampage/privacy-policy.html).
 - `app-ads.txt`: AdMob authorised ad sellers for every game of the studio. It
   must stay at the site root, which is the developer website in Play Console.
 - `style.css` and `logo.svg`: shared by every page.
