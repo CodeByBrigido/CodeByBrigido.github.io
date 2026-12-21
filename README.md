@@ -3,9 +3,10 @@
 Public website of Brigido's Studio, served with GitHub Pages at https://codebybrigido.github.io/.
 
 - `index.html`: the studio home page, with a card for each game.
-- `<game>/`: one folder per game, with its `index.html`, `privacy-policy.html` and
-  `terms.html` (linked from that game's Google Play listing). For a new game, copy
-  `eternal-assault/` and add a card on the home page.
+- `<game>/`: one folder per game, with its `index.html` (a Google Play button, then the
+  links to the policies), `privacy-policy.html` and `terms.html` (linked from that game's
+  Google Play listing). For a new game, copy `eternal-assault/`, set its package in the
+  Google Play button and add a card on the home page.
   - `eternal-assault/`: **Eternal Assault: Tower Defense**
     (https://codebybrigido.github.io/eternal-assault/privacy-policy.html).
   - `battle-beyond-dawn/`: **Battle Beyond Dawn**
