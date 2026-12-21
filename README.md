@@ -12,6 +12,8 @@ Public website of Brigido's Studio, served with GitHub Pages at https://codebybr
     (https://codebybrigido.github.io/battle-beyond-dawn/privacy-policy.html).
   - `gunmunch/`: **Gunmunch**
     (https://codebybrigido.github.io/gunmunch/privacy-policy.html).
+  - `deep-gold/`: **Idle Miner: Deep Gold**
+    (https://codebybrigido.github.io/deep-gold/privacy-policy.html).
 - `app-ads.txt`: AdMob authorised ad sellers for every game of the studio. It
   must stay at the site root, which is the developer website in Play Console.
 - `style.css` and `logo.svg`: shared by every page.
