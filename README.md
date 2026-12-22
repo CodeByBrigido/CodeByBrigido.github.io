@@ -19,7 +19,7 @@ Public website of Brigido's Studio, served with GitHub Pages at https://codebybr
     (https://codebybrigido.github.io/hero-rampage/privacy-policy.html).
   - `cubelings/`: **Cubelings**
     (https://codebybrigido.github.io/cubelings/privacy-policy.html).
-  - `farmbrook/`: **Farmbrook**
+  - `farmbrook/`: **Farm Brook**
     (https://codebybrigido.github.io/farmbrook/privacy-policy.html).
   - `deep-gold/`: **Idle Miner: Deep Gold**
     (https://codebybrigido.github.io/deep-gold/privacy-policy.html).
