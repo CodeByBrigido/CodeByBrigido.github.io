@@ -279,17 +279,16 @@
       "title": "AeroHub Idle Tycoon",
       "genre": "Idle Tycoon",
       "category": "idle",
-      "tagline": "Run the airport from the inside.",
-      "description": "Passengers arrive, check in, wait, enjoy the rooms you build and fly away. Buy and improve every object, bring in bigger planes and keep each traveller happy until the plane leaves. Prices are clear and the planes work on their own.",
+      "tagline": "Build your airport from the inside.",
+      "description": "This airport is yours now. The first bus is already at the door! Welcome the passengers, open shops, fill the planes and turn a simple airstrip into a seven-star legend. The airport keeps earning while you are away, and the money is collected on its own.",
       "highlights": [
-        "Build rooms passengers love to visit",
-        "Objects with ten levels and new looks",
-        "Bigger planes as the airport grows",
-        "Orders and goods brought in by plane"
+        "More than 40 shops, from donuts to a dinosaur museum",
+        "20 crazy planes that fly to 24 places",
+        "80 airports to travel, all the way to the moon",
+        "Managers with their own faces and talents"
       ],
       "package": "com.aerohubtycoon.game",
-      "onPlay": false,
-      "art": false
+      "onPlay": false
     }
   ]
 }
