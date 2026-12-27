@@ -262,17 +262,16 @@
       "title": "Terminal Takeoff Idle",
       "genre": "Idle Tycoon",
       "category": "idle",
-      "tagline": "Build your airport and watch it run itself.",
-      "description": "Build runways, stands and service buildings, watch the planes taxi between them and grow a small airstrip into a chain of airports. Every tap is optional: planes find their bay on their own, and tapping only makes things faster.",
+      "tagline": "Build an airport, collect planes and conquer 15 worlds.",
+      "description": "The first plane is already on its way. Turn a runway surrounded by ruins into the busiest place in the sky: send planes to their bays, collect the money and watch everything grow. The airport keeps running on its own, and the journey goes all the way to the Moon.",
       "highlights": [
-        "Clear old plots and build your airport piece by piece",
-        "Managers who keep the airport running",
-        "New destinations to open around the world",
+        "75 different buildings that change with every star",
+        "12 planes to collect, from a tiny propeller to a double-decker giant",
+        "15 worlds and routes to 20 famous cities",
         "Money earned while you are away"
       ],
       "package": "com.terminaltakeoff.game",
-      "onPlay": false,
-      "art": false
+      "onPlay": false
     },
     {
       "slug": "aerohub",
