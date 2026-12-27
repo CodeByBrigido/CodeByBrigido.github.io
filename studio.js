@@ -1,40 +1,116 @@
-const gameData={
-"eternal-assault":{title:"Eternal Assault: Tower Defense",genre:"Tower Defense",description:"Hold the last tower against hordes that come from every side. Pick one of nine heroes, climb the tower and fight. Your hero attacks on their own and casts abilities as they recharge; you choose when to unleash the ultimate. Every level-up lets you choose a new ability, an upgrade or a powerful boon. Conquer 70 campaign stages across 10 hand-made maps, then see how long you can survive in Endless Siege.",icon:"eternal-assault/icon.png",feature:"assets/games/eternal-assault/feature.png",screenshots:["assets/games/eternal-assault/screenshot-1.png","assets/games/eternal-assault/screenshot-2.png"],highlights:["9 heroes, each with a distinct playstyle","70 campaign stages across 10 handcrafted maps","Endless waves, bosses and tower repairs","Gear, talents, missions and long-term progression"]},
-"battle-beyond-dawn":{title:"Battle Beyond Dawn",genre:"Strategy",description:"Lead your army through the ages in a fast lane battler made for one hand. Food fills up on its own. Choose which troops to send and when: fighters up front, shooters behind and heavy units to break the line. Your army marches and fights by itself. Smash the enemy tower before they reach yours, then unlock new eras, troops, weapons and battlefields.",icon:"battle-beyond-dawn/icon.png",feature:"assets/games/battle-beyond-dawn/feature.png",screenshots:["assets/games/battle-beyond-dawn/screenshot-1.jpg","assets/games/battle-beyond-dawn/screenshot-2.jpg"],highlights:["4 timelines, each with 6 eras","25 skills and 30 heroes to unlock","Dungeons, giant bosses and daily events","Offline play and Google Play Games support"]},
-"gunmunch":{title:"Gunmunch",genre:"Action Roguelite",description:"Move with one thumb while your hero fires automatically. Survive the horde, choose a new skill every level and build a stronger fighter with evolving abilities, gear and companions. Battle through dangerous worlds, take on their bosses and see how long you can last.",icon:"gunmunch/icon.png",feature:"assets/games/gunmunch/feature.jpg",screenshots:["assets/games/gunmunch/screenshot-1.jpg","assets/games/gunmunch/screenshot-2.jpg"],highlights:["Fast, one-thumb survival action","13 skills to evolve and combine","Collect gear and bring a pet companion","Battle through 10 worlds and take on their bosses"]},
-"downtown-runner":{title:"Downtown Runner",genre:"Endless Runner",description:"Run through the city as a courier. Switch lanes, jump, roll and climb across busy avenues, roadworks, parks and night markets. Grab power-ups, collect red stars, unlock new outfits and push your best score a little further every run.",icon:"downtown-runner/icon.png",feature:"assets/games/downtown-runner/feature.jpg",screenshots:["assets/games/downtown-runner/screenshot-1.jpg","assets/games/downtown-runner/screenshot-2.jpg"],highlights:["Fast-paced endless running","Multiple city environments to explore","Power-ups and collectible red stars","Unlock outfits and beat your best score"]},
-"hero-rampage":{title:"Hero Rampage",genre:"Action Roguelike",description:"Fight room by room through dangerous chapters. Move to dodge incoming attacks, stop to fire, draft new skills and defeat powerful bosses as you build your hero. Unlock new characters, grow stronger with permanent talents and test your limits in Endless mode.",icon:"hero-rampage/icon.png",feature:"assets/games/hero-rampage/feature.jpg",screenshots:["assets/games/hero-rampage/screenshot-1.jpg","assets/games/hero-rampage/screenshot-2.jpg"],highlights:["Six chapters and an Endless mode","Five heroes to unlock","Skill drafts and permanent talents","Boss fights at the end of each chapter"]},
-"cubelings":{title:"Cubelings",genre:"Puzzle",description:"Fit colourful blocks onto an 8×8 board, complete rows and columns and keep your combo alive. Take on Classic, Journey, Daily Challenge and Blitz modes, then challenge friends and climb the rankings.",icon:"cubelings/icon.png",feature:"assets/games/cubelings/feature.png",screenshots:["assets/games/cubelings/screenshot-1.png","assets/games/cubelings/screenshot-2.png"],highlights:["Classic, Journey, Daily Challenge and Blitz modes","Combo-focused block puzzle gameplay","Duels with friends and global rankings","Google Play Games support"]},
-"farmbrook":{title:"Farm Brook",genre:"Simulation",description:"Build a thriving countryside farm. Grow crops, care for animals, craft goods in your workshops and fulfil orders from your neighbours. Expand your fields, improve your production and watch your farm grow while you are away.",icon:"farmbrook/icon.png",feature:"assets/games/farmbrook/feature.png",screenshots:["assets/games/farmbrook/screenshot-1.jpg","assets/games/farmbrook/screenshot-2.jpg"],highlights:["Grow crops and care for farm animals","Craft goods in eight workshops","Complete orders and expand your fields","Playable in 22 languages"]},
-"deep-gold":{title:"Idle Miner: Deep Gold",genre:"Idle Tycoon",description:"Build a mining operation that keeps working while you are away. Extract ore, refine and sell it, hire managers and explore new mining sites to grow your fortune. Invest in upgrades, recruit agents and start again stronger with Deep Gold bars.",icon:"deep-gold/icon.png",feature:"assets/games/deep-gold/feature.png",screenshots:["assets/games/deep-gold/screenshot-1.jpg","assets/games/deep-gold/screenshot-2.jpg"],highlights:["Idle mining and refinery progression","Hire foremen and recruit agents","Explore five mining sites","Prestige with Deep Gold bars"]},
-"sudoku-nova":{title:"Sudoku Nova",genre:"Puzzle",description:"Enjoy classic Sudoku with a fresh daily puzzle, five difficulty levels and helpful hints that explain the logic behind each move. Build a streak, earn medals and master every board. Play offline whenever you like.",icon:"sudoku-nova/icon.png",feature:"assets/games/sudoku-nova/feature.png",screenshots:["assets/games/sudoku-nova/screenshot-1.png","assets/games/sudoku-nova/screenshot-2.png"],highlights:["Five levels from Easy to Master","A new daily puzzle and streaks","Hints that explain solving techniques","Offline play in 22 languages"]},
-"gear-rampage":{title:"Gear Rampage",genre:"Strategy / Defense",description:"Build a mechanical defence around the Heart Engine. Place and merge gears, connect your power network, train troops and protect your fortress from waves of monsters. Push through unique zones, take on Titan bosses and test your build in Endless mode.",icon:"gear-rampage/icon.png",feature:"assets/games/gear-rampage/feature.png",screenshots:["assets/games/gear-rampage/screenshot-1.jpg","assets/games/gear-rampage/screenshot-2.jpg"],highlights:["Gear placement, merging and power chains","Ten zones with unique enemies","Titan boss encounters","Endless mode for the ultimate challenge"]},
-"bike-safari":{title:"Bike Safari",genre:"Racing",description:"A one-finger downhill bike race over islands that float in the sky. Hold to dive, let go to fly and land with the slope to build speed. Chain perfect landings, fire the turbo and leap through the goal ring: every metre of your long jump counts for the ranking, the coins and the next stage.",icon:"bike-safari/icon.png",feature:"assets/games/bike-safari/feature.jpg",screenshots:["assets/games/bike-safari/screenshot-1.jpg","assets/games/bike-safari/screenshot-2.jpg"],highlights:["30 islands with five stages each, then endless tours","30 riders, 30 bikes and 30 trails to collect","Daily and weekly missions","Playable in 21 languages"]},
-"war-road":{title:"War Road",genre:"Army Runner",description:"The machines took the roads, and you lead the last battalion. Drag to steer your army through number gates, shoot through the horde and call your heroes at the right moment. Strengthen your camp between marches, hold the wall in an endless Siege and take on a new raid every day.",icon:"war-road/icon.png",feature:"assets/games/war-road/feature.jpg",screenshots:["assets/games/war-road/screenshot-1.jpg","assets/games/war-road/screenshot-2.jpg"],highlights:["60 stages across six worlds","Five giant bosses","Eight heroes earned by playing","Playable in 21 languages"]},
-"hearthlight-isles":{title:"Hearthlight Isles",genre:"Cozy Survival Idle",description:"Gloom covers the isles and only your hearth still burns. Light the land tile by tile, raise a camp that works while you are away, gather ten heroes and hold out through short night battles. Then light the Great Beacon and sail to the next island.",icon:"hearthlight-isles/icon.png",feature:"assets/games/hearthlight-isles/feature.jpg",screenshots:["assets/games/hearthlight-isles/screenshot-1.jpg","assets/games/hearthlight-isles/screenshot-2.jpg"],highlights:["A new hex island on every voyage","Ten camp buildings and ten heroes","Short night battles around the hearth","Playable in 21 languages"]},
-"idle-blade-quest":{title:"Idle Blade Quest",genre:"Idle RPG",description:"A seed with a sprout on its head walks a wild, half ruined world and cuts through what is withering it. Your hero fights on its own while you pick skills, forge three pieces of gear into a better one and take on the next chapter.",icon:"idle-blade-quest/icon.png",feature:"assets/games/idle-blade-quest/feature.jpg",screenshots:["assets/games/idle-blade-quest/screenshot-1.jpg","assets/games/idle-blade-quest/screenshot-2.jpg"],highlights:["Automatic battles in short runs","Choose skills as you level up","Forge and upgrade your gear","Playable in 21 languages"]},
-"capyzooka":{title:"Capyzooka",genre:"Merge Shooter",description:"A squad of unbothered capybaras blasts through ice and rock to free its frozen hot springs. Merge blasters to hit harder, aim with one finger, tap the monsters’ glowing cores and set off a frenzy when it counts.",icon:"capyzooka/icon.png",feature:"assets/games/capyzooka/feature.png",screenshots:["assets/games/capyzooka/screenshot-1.jpg","assets/games/capyzooka/screenshot-2.jpg"],highlights:["Merge blasters on a 15-slot board","Six lands full of ice and monsters","Outfits for the whole crew","Coins earned while you are away"]}
-};
-function renderGamePage(){
- const root=document.getElementById("game-page");if(!root)return;
- const slug=root.dataset.game;const game=gameData[slug];
- if(!game){root.innerHTML='<div class="studio-wrap detail-page"><h1>Game not found</h1><a href="../">Back to Brigido\'s Studio</a></div>';return;}
- const featureStyle=game.feature?"--hero-art:url('../"+game.feature+"')":"";
- const screenshots=game.screenshots&&game.screenshots.length?'<section class="gallery-section"><h2>Inside the game</h2><div class="gallery-grid">'+game.screenshots.map((src,i)=>'<img src="../'+src+'" alt="'+game.title+' gameplay screenshot '+(i+1)+'" loading="lazy">').join("")+'</div></section>':"";
- root.innerHTML='<div class="studio-wrap detail-page">'+
- '<nav class="breadcrumbs"><a href="../">Home</a> <span> / </span> <a href="../#games">Our games</a> <span> / </span> '+game.title+'</nav>'+
- '<section class="detail-hero '+(game.feature?"has-art":"no-art")+'" style="'+featureStyle+'">'+
- '<div class="detail-copy"><span class="eyebrow">'+game.genre+'</span><h1 class="detail-title">'+game.title+'</h1><p class="detail-description">'+game.description+'</p><span class="detail-status">Coming soon to Google Play</span></div>'+
- '<div class="detail-icon"><img src="../'+game.icon+'" alt="'+game.title+' app icon"></div></section>'+
- '<section class="detail-content"><div><h2>About the game</h2><p>'+game.description+'</p></div><div><h2>Game highlights</h2><ul class="feature-list">'+game.highlights.map(item=>'<li>'+item+'</li>').join("")+'</ul></div></section>'+
- screenshots+
- '<div class="detail-legal"><a href="../privacy-policy.html">Privacy Policy</a><a href="../terms.html">Terms of Use</a><a href="mailto:eng.brigido@gmail.com">Contact</a></div></div>';
+// Access key of the contact form (web3forms.com). It is public by design: it only says which inbox receives the messages.
+// While it is empty the form opens the visitor's email app with the message ready.
+const FORM_KEY = "";
+const FORM_INBOX = "eng.brigido@gmail.com";
+const WEEK_SIZE = 6;
+
+// Same random selection for everyone during the week; it changes by itself every Monday (UTC).
+function pickOfTheWeek(list, count, now = Date.now()) {
+  let seed = Math.floor((now / 864e5 + 3) / 7) * 2654435761 >>> 0;
+  const random = () => {
+    seed = (seed + 0x6d2b79f5) >>> 0;
+    let t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+  const pool = [...list];
+  for (let i = pool.length - 1; i > 0; i--) {
+    const j = Math.floor(random() * (i + 1));
+    [pool[i], pool[j]] = [pool[j], pool[i]];
+  }
+  return pool.slice(0, count);
 }
-function initCatalogue(){
- const cards=[...document.querySelectorAll(".game-card")];if(!cards.length)return;
- const chips=[...document.querySelectorAll("[data-filter]")];const search=document.getElementById("game-search");let active="all";
- function apply(){const query=(search?.value||"").trim().toLowerCase();cards.forEach(card=>{const matchCategory=active==="all"||card.dataset.category===active;const matchQuery=card.textContent.toLowerCase().includes(query);card.hidden=!(matchCategory&&matchQuery);});}
- chips.forEach(chip=>chip.addEventListener("click",()=>{active=chip.dataset.filter;chips.forEach(item=>item.classList.toggle("active",item===chip));apply();}));
- search?.addEventListener("input",apply);
+
+function initWeek() {
+  const track = document.querySelector(".week-track");
+  if (!track) return;
+  const slides = [...track.children];
+  const chosen = pickOfTheWeek(slides, WEEK_SIZE);
+  slides.filter(s => !chosen.includes(s)).forEach(s => s.remove());
+  chosen.forEach(s => { s.hidden = false; track.append(s); });
+  const step = () => chosen[0].getBoundingClientRect().width + parseFloat(getComputedStyle(track).columnGap || 0);
+  const move = dir => {
+    const end = track.scrollWidth - track.clientWidth;
+    const at = track.scrollLeft;
+    const left = dir > 0 && at >= end - 8 ? 0 : dir < 0 && at <= 8 ? end : at + dir * step();
+    track.scrollTo({ left, behavior: calm.matches ? "auto" : "smooth" });
+  };
+  const calm = matchMedia("(prefers-reduced-motion: reduce)");
+  document.querySelectorAll("[data-week]").forEach(b => b.addEventListener("click", () => { stop(); move(+b.dataset.week); }));
+  let timer = 0;
+  const stop = () => { clearInterval(timer); timer = -1; };
+  let paused = false;
+  const section = track.closest("section");
+  ["pointerenter", "focusin"].forEach(e => section.addEventListener(e, () => { paused = true; }));
+  ["pointerleave", "focusout"].forEach(e => section.addEventListener(e, () => { paused = false; }));
+  ["pointerdown", "wheel", "touchstart", "keydown"].forEach(e => track.addEventListener(e, stop, { passive: true }));
+  if (!calm.matches) timer = setInterval(() => { if (!paused && !document.hidden) move(1); }, 5000);
 }
-document.addEventListener("DOMContentLoaded",()=>{renderGamePage();initCatalogue();});
+
+function initCatalogue() {
+  const cards = [...document.querySelectorAll("#games .game-card")];
+  if (!cards.length) return;
+  const chips = [...document.querySelectorAll("[data-filter]")];
+  const search = document.getElementById("game-search");
+  const none = document.querySelector(".no-results");
+  let active = "all";
+  const apply = () => {
+    const query = search.value.trim().toLowerCase();
+    let shown = 0;
+    cards.forEach(card => {
+      const ok = (active === "all" || card.dataset.category === active) && card.textContent.toLowerCase().includes(query);
+      card.hidden = !ok;
+      shown += ok;
+    });
+    none.hidden = shown > 0;
+  };
+  chips.forEach(chip => chip.addEventListener("click", () => {
+    active = chip.dataset.filter;
+    chips.forEach(c => { c.classList.toggle("active", c === chip); c.setAttribute("aria-pressed", c === chip); });
+    apply();
+  }));
+  search.addEventListener("input", apply);
+}
+
+function initFeatured() {
+  const video = document.querySelector(".featured video");
+  if (!video) return;
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) { video.removeAttribute("autoplay"); video.pause(); return; }
+  new IntersectionObserver(([e]) => { e.isIntersecting ? video.play().catch(() => {}) : video.pause(); }).observe(video);
+}
+
+function initContact() {
+  const form = document.getElementById("contact-form");
+  if (!form) return;
+  const status = form.querySelector(".form-status");
+  const button = form.querySelector("button");
+  const say = (text, kind) => { status.textContent = text; status.dataset.kind = kind; };
+  form.addEventListener("submit", async event => {
+    event.preventDefault();
+    const bad = [...form.querySelectorAll("[required]")].find(f => !f.checkValidity());
+    form.classList.add("checked");
+    if (bad) { say(bad.type === "email" && bad.value ? "Check the email address." : "Fill in your name, email and message.", "error"); bad.focus(); return; }
+    const data = Object.fromEntries(new FormData(form));
+    if (data.botcheck) return;
+    const subject = `[Site] ${data.game}: ${data.name}`;
+    if (!FORM_KEY) {
+      location.href = `mailto:${FORM_INBOX}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(data.message)}`;
+      say("Your email app opened with the message ready. Just press send there.", "ok");
+      return;
+    }
+    button.disabled = true;
+    say("Sending…", "");
+    try {
+      const reply = await fetch("https://api.web3forms.com/submit", { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify({ ...data, access_key: FORM_KEY, subject, from_name: "Brigido's Studio site", replyto: data.email }) });
+      if (!(await reply.json()).success) throw new Error("refused");
+      form.reset();
+      form.classList.remove("checked");
+      say("Message sent. We will answer by email.", "ok");
+    } catch {
+      say("The message was not sent. Check your connection and try again.", "error");
+    }
+    button.disabled = false;
+  });
+}
+
+document.addEventListener("DOMContentLoaded", () => { initWeek(); initCatalogue(); initFeatured(); initContact(); });

@@ -1,0 +1,295 @@
+{
+  "featured": "capyzooka",
+  "games": [
+    {
+      "slug": "eternal-assault",
+      "title": "Eternal Assault: Tower Defense",
+      "genre": "Tower Defense",
+      "category": "strategy",
+      "tagline": "One tower. One hero. Endless hordes.",
+      "description": "Hold the last tower against hordes that come from every side. Pick one of nine heroes, climb the tower and fight. Your hero attacks on their own and casts abilities as they recharge; you choose when to unleash the ultimate. Every level-up lets you choose a new ability, an upgrade or a powerful boon. Conquer 70 campaign stages across 10 hand-made maps, then see how long you can survive in Endless Siege.",
+      "highlights": [
+        "9 heroes, each with a distinct playstyle",
+        "70 campaign stages across 10 handcrafted maps",
+        "Endless waves, bosses and tower repairs",
+        "Gear, talents, missions and long-term progression"
+      ],
+      "package": "com.eternalassault.game",
+      "onPlay": true
+    },
+    {
+      "slug": "battle-beyond-dawn",
+      "title": "Battle Beyond Dawn",
+      "genre": "Strategy",
+      "category": "strategy",
+      "tagline": "Lead your army across the ages.",
+      "description": "Lead your army through the ages in a fast lane battler made for one hand. Food fills up on its own. Choose which troops to send and when: fighters up front, shooters behind and heavy units to break the line. Your army marches and fights by itself. Smash the enemy tower before they reach yours, then unlock new eras, troops, weapons and battlefields.",
+      "highlights": [
+        "4 timelines, each with 6 eras",
+        "25 skills and 30 heroes to unlock",
+        "Dungeons, giant bosses and daily events",
+        "Offline play and Google Play Games support"
+      ],
+      "package": "com.battlebeyonddawn.game",
+      "onPlay": true
+    },
+    {
+      "slug": "gunmunch",
+      "title": "Gunmunch",
+      "genre": "Action Roguelite",
+      "category": "action",
+      "tagline": "One thumb. One hero. Endless hordes.",
+      "description": "Move with one thumb while your hero fires automatically. Survive the horde, choose a new skill every level and build a stronger fighter with evolving abilities, gear and companions. Battle through dangerous worlds, take on their bosses and see how long you can last.",
+      "highlights": [
+        "Fast, one-thumb survival action",
+        "13 skills to evolve and combine",
+        "Collect gear and bring a pet companion",
+        "Battle through 10 worlds and take on their bosses"
+      ],
+      "package": "com.gunmunch.game",
+      "onPlay": true
+    },
+    {
+      "slug": "downtown-runner",
+      "title": "Downtown Runner",
+      "genre": "Endless Runner",
+      "category": "action",
+      "tagline": "Run the city. Dodge the traffic.",
+      "description": "Run through the city as a courier. Switch lanes, jump, roll and climb across busy avenues, roadworks, parks and night markets. Grab power-ups, collect red stars, unlock new outfits and push your best score a little further every run.",
+      "highlights": [
+        "Fast-paced endless running",
+        "Multiple city environments to explore",
+        "Power-ups and collectible red stars",
+        "Unlock outfits and beat your best score"
+      ],
+      "package": "com.downtownrunner.game",
+      "onPlay": true
+    },
+    {
+      "slug": "hero-rampage",
+      "title": "Hero Rampage",
+      "genre": "Action Roguelike",
+      "category": "action",
+      "tagline": "Move to dodge. Stop to shoot.",
+      "description": "Fight room by room through dangerous chapters. Move to dodge incoming attacks, stop to fire, draft new skills and defeat powerful bosses as you build your hero. Unlock new characters, grow stronger with permanent talents and test your limits in Endless mode.",
+      "highlights": [
+        "Six chapters and an Endless mode",
+        "Five heroes to unlock",
+        "Skill drafts and permanent talents",
+        "Boss fights at the end of each chapter"
+      ],
+      "package": "com.herorampage.game",
+      "onPlay": true
+    },
+    {
+      "slug": "bike-safari",
+      "title": "Bike Safari",
+      "genre": "Racing",
+      "category": "action",
+      "tagline": "Hold to dive. Let go to fly.",
+      "description": "A one-finger downhill bike race over islands that float in the sky. Hold to dive, let go to fly and land with the slope to build speed. Chain perfect landings, fire the turbo and leap through the goal ring: every metre of your long jump counts for the ranking, the coins and the next stage.",
+      "highlights": [
+        "30 islands with five stages each, then endless tours",
+        "30 riders, 30 bikes and 30 trails to collect",
+        "Daily and weekly missions",
+        "Playable in 21 languages"
+      ],
+      "package": "com.bikesafari.game",
+      "onPlay": true
+    },
+    {
+      "slug": "cubelings",
+      "title": "Cubelings",
+      "genre": "Puzzle",
+      "category": "puzzle",
+      "tagline": "Drop the blocks. Clear the lines.",
+      "description": "Fit colourful blocks onto an 8×8 board, complete rows and columns and keep your combo alive. Take on Classic, Journey, Daily Challenge and Blitz modes, then challenge friends and climb the rankings.",
+      "highlights": [
+        "Classic, Journey, Daily Challenge and Blitz modes",
+        "Combo-focused block puzzle gameplay",
+        "Duels with friends and global rankings",
+        "Google Play Games support"
+      ],
+      "package": "com.cubelings.game",
+      "onPlay": true
+    },
+    {
+      "slug": "farmbrook",
+      "title": "Farm Brook",
+      "genre": "Simulation",
+      "category": "simulation",
+      "tagline": "Grow, raise, cook and deliver.",
+      "description": "Build a thriving countryside farm. Grow crops, care for animals, craft goods in your workshops and fulfil orders from your neighbours. Expand your fields, improve your production and watch your farm grow while you are away.",
+      "highlights": [
+        "Grow crops and care for farm animals",
+        "Craft goods in eight workshops",
+        "Complete orders and expand your fields",
+        "Playable in 22 languages"
+      ],
+      "package": "com.farmbrook.game",
+      "onPlay": true
+    },
+    {
+      "slug": "deep-gold",
+      "title": "Idle Miner: Deep Gold",
+      "genre": "Idle Tycoon",
+      "category": "idle",
+      "tagline": "Dig deeper. Strike gold.",
+      "description": "Build a mining operation that keeps working while you are away. Extract ore, refine and sell it, hire managers and explore new mining sites to grow your fortune. Invest in upgrades, recruit agents and start again stronger with Deep Gold bars.",
+      "highlights": [
+        "Idle mining and refinery progression",
+        "Hire foremen and recruit agents",
+        "Explore five mining sites",
+        "Prestige with Deep Gold bars"
+      ],
+      "package": "com.deepgold.game",
+      "onPlay": true
+    },
+    {
+      "slug": "sudoku-nova",
+      "title": "Sudoku Nova",
+      "genre": "Puzzle",
+      "category": "puzzle",
+      "tagline": "Classic Sudoku, made bright.",
+      "description": "Enjoy classic Sudoku with a fresh daily puzzle, five difficulty levels and helpful hints that explain the logic behind each move. Build a streak, earn medals and master every board. Play offline whenever you like.",
+      "highlights": [
+        "Five levels from Easy to Master",
+        "A new daily puzzle and streaks",
+        "Hints that explain solving techniques",
+        "Offline play in 22 languages"
+      ],
+      "package": "com.sudokunova.game",
+      "onPlay": true
+    },
+    {
+      "slug": "gear-rampage",
+      "title": "Gear Rampage",
+      "genre": "Strategy / Defense",
+      "category": "strategy",
+      "tagline": "Mesh the gears. Hold the wall.",
+      "description": "One turning heart. A board full of gears. A horde at the wall. Drop gears around the Heart Engine and watch them mesh: every gear that turns trains heroes, fires bolts, lobs bombs or speeds up its neighbours. Merge two equal gears into a stronger one and build the machine that keeps your fortress standing.",
+      "highlights": [
+        "24 gears to collect, merge and level up",
+        "Twelve heroes who hold the line for you",
+        "Ten zones and over 100 monsters",
+        "Defense, Siege and Endless modes"
+      ],
+      "package": "com.gearrampage.game",
+      "onPlay": true
+    },
+    {
+      "slug": "war-road",
+      "title": "War Road",
+      "genre": "Army Runner",
+      "category": "action",
+      "tagline": "Pick the gate. Grow the army.",
+      "description": "The machines took the roads, and you lead the last battalion. Drag to steer your army through number gates, shoot through the horde and call your heroes at the right moment. Strengthen your camp between marches, hold the wall in an endless Siege and take on a new raid every day.",
+      "highlights": [
+        "60 stages across six worlds",
+        "Five giant bosses",
+        "Eight heroes earned by playing",
+        "Playable in 21 languages"
+      ],
+      "package": "com.warroad.game",
+      "onPlay": true
+    },
+    {
+      "slug": "hearthlight-isles",
+      "title": "Hearthlight Isles",
+      "genre": "Cozy Survival Idle",
+      "category": "idle",
+      "tagline": "Light the isles, tile by tile.",
+      "description": "Gloom covers the isles and only your hearth still burns. Light the land tile by tile, raise a camp that works while you are away, gather ten heroes and hold out through short night battles. Then light the Great Beacon and sail to the next island.",
+      "highlights": [
+        "A new hex island on every voyage",
+        "Ten camp buildings and ten heroes",
+        "Short night battles around the hearth",
+        "Playable in 21 languages"
+      ],
+      "package": "com.hearthlight.game",
+      "onPlay": true
+    },
+    {
+      "slug": "idle-blade-quest",
+      "title": "Idle Blade Quest",
+      "genre": "Idle RPG",
+      "category": "idle",
+      "tagline": "Small sprout. Sharp blade.",
+      "description": "A seed with a sprout on its head walks a wild, half ruined world and cuts through what is withering it. Your hero fights on its own while you pick skills, forge three pieces of gear into a better one and take on the next chapter.",
+      "highlights": [
+        "Automatic battles in short runs",
+        "Choose skills as you level up",
+        "Forge and upgrade your gear",
+        "Playable in 21 languages"
+      ],
+      "package": "com.idlebladequest.game",
+      "onPlay": true
+    },
+    {
+      "slug": "capyzooka",
+      "title": "Capyzooka: Bazooka Chaos",
+      "genre": "Action",
+      "category": "action",
+      "tagline": "Blast first, nap later.",
+      "description": "She looks cuddly. The giants thought so too. Grab the bazooka, gather your squad and tear through four wild worlds, leaving nothing but splinters. Your capybara aims and fires on her own: you just choose where the mayhem starts. Dodge the red circles, take down the giants and hit back with everything you have.",
+      "highlights": [
+        "Six cannons, each with its own way to wreck things",
+        "Four worlds guarded by giant bosses",
+        "Call up to four friends and dress them all",
+        "Short stages, made for one hand, offline too"
+      ],
+      "package": "com.capyzooka.game",
+      "onPlay": true
+    },
+    {
+      "slug": "word-mountain",
+      "title": "Word Mountain",
+      "genre": "Word Puzzle",
+      "category": "puzzle",
+      "tagline": "Slide, spell and climb to the clouds.",
+      "description": "Slide your finger over the letters, spell words and climb a mountain that never ends. Every level is one step up the path: the ground lights up where you walked, the arrow shows where you are, and what comes next hides in the clouds. No clock, no lives, no game over.",
+      "highlights": [
+        "Endless levels across 12 changing lands",
+        "A big board, missions and a gift every day",
+        "Tips that show a letter, hit words or draw the path",
+        "Playable in 20 languages, offline too"
+      ],
+      "package": "com.wordmountain.game",
+      "onPlay": false
+    },
+    {
+      "slug": "terminal-takeoff",
+      "title": "Terminal Takeoff Idle",
+      "genre": "Idle Tycoon",
+      "category": "idle",
+      "tagline": "Build your airport and watch it run itself.",
+      "description": "Build runways, stands and service buildings, watch the planes taxi between them and grow a small airstrip into a chain of airports. Every tap is optional: planes find their bay on their own, and tapping only makes things faster.",
+      "highlights": [
+        "Clear old plots and build your airport piece by piece",
+        "Managers who keep the airport running",
+        "New destinations to open around the world",
+        "Money earned while you are away"
+      ],
+      "package": "com.terminaltakeoff.game",
+      "onPlay": false,
+      "art": false
+    },
+    {
+      "slug": "aerohub",
+      "title": "AeroHub Idle Tycoon",
+      "genre": "Idle Tycoon",
+      "category": "idle",
+      "tagline": "Run the airport from the inside.",
+      "description": "Passengers arrive, check in, wait, enjoy the rooms you build and fly away. Buy and improve every object, bring in bigger planes and keep each traveller happy until the plane leaves. Prices are clear and the planes work on their own.",
+      "highlights": [
+        "Build rooms passengers love to visit",
+        "Objects with ten levels and new looks",
+        "Bigger planes as the airport grows",
+        "Orders and goods brought in by plane"
+      ],
+      "package": "com.aerohubtycoon.game",
+      "onPlay": false,
+      "art": false
+    }
+  ]
+}

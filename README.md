@@ -3,21 +3,25 @@
 Official website for Brigido's Studio, published with GitHub Pages at https://codebybrigido.github.io/.
 
 ## Structure
-- `index.html`: dark studio homepage and game catalogue.
-- `studio.css`: shared dark theme and responsive layout.
-- `studio.js`: game detail renderer and catalogue filters.
-- `<game>/index.html`: individual game pages using the shared renderer and game data in `studio.js`.
-- `privacy-policy.html` and `terms.html`: studio-wide legal documents for all games.
-- Legacy `<game>/privacy-policy.html` and `<game>/terms.html` URLs redirect to the central documents. Keep these redirects because existing Google Play listings may still reference them.
-- `assets/games/`: store feature graphics and screenshots copied from the individual game repositories.
+- `tools/games.json`: every game (title, texts, category, Android package) and which one is featured. **Edit this, not the pages.**
+- `tools/build.mjs`: writes `index.html`, `contact.html`, `sitemap.xml` and every `<game>/index.html`. Run `node tools/build.mjs` after any change.
+- `studio.css` and `studio.js`: styles, catalogue filters, games of the week and contact form.
+- `assets/games/<slug>/`: `feature.webp` (1024x500), `feature-640.webp`, `icon.webp` (192x192) and `shot-1.webp` to `shot-8.webp` (540x960), taken from the store art of each game.
+- `assets/featured/<slug>.mp4` and `.webp`: silent gameplay loop (540x960) and its poster for the featured game.
+- `privacy-policy.html` and `terms.html`: studio-wide legal documents for all games, edited by hand.
+- Legacy `<game>/privacy-policy.html` and `<game>/terms.html` URLs redirect to the central documents. Keep them: Google Play listings may still point there.
 - `app-ads.txt`: AdMob authorised sellers file. Keep it at the site root.
-- `logo.svg`: studio logo.
+
+## Games of the week
+`studio.js` picks six games at random from the week number, so everyone sees the same ones and they change by themselves every Monday. No job to run.
+
+## Contact form
+Put the Web3Forms access key in `FORM_KEY` (top of `studio.js`). While it is empty, the form opens the visitor's email app instead.
 
 ## Adding a game
-1. Add the game's icon and detail page folder.
-2. Add its entry to `gameData` in `studio.js`.
-3. Add a card to the catalogue in `index.html`.
-4. Add store artwork under `assets/games/<slug>/` when available.
-5. Update the studio-wide Privacy Policy or Terms if the new game introduces different data practices or purchase features.
+1. Add its entry to `tools/games.json`. `onPlay: false` shows "In development" instead of the Google Play link; `art: false` means there is no store art yet.
+2. Add its images under `assets/games/<slug>/` and `<slug>/icon.png`.
+3. Run `node tools/build.mjs`.
+4. Update the studio-wide Privacy Policy or Terms if the game introduces different data practices or purchase features.
 
 Keep the legal documents accurate for the actual features shipped in each game. Update their "Last updated" date whenever they change.
