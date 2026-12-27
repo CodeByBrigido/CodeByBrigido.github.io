@@ -58,15 +58,21 @@ h1,h2,h3{text-wrap:balance}
 .week-nav{display:flex;gap:8px}
 .week-nav button{width:46px;height:46px;border:1px solid #444a55;border-radius:50%;background:transparent;font-size:19px;cursor:pointer}
 .week-nav button:hover{background:var(--accent);border-color:var(--accent);color:#10130c}
-.week-track{display:flex;gap:20px;margin:0;padding:0 0 6px;list-style:none;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:16px}
-.week-track::-webkit-scrollbar{display:none}
-.week-slide{flex:0 0 calc((100% - 20px)/2);scroll-snap-align:start}
-.week-slide a{display:block;height:100%;overflow:hidden;border:1px solid #242933;border-radius:16px;background:var(--surface)}
-.week-slide a:hover{border-color:#6a7482}
+.week-stage{display:grid;margin:0;padding:0;list-style:none;overflow:hidden;border:1px solid #242933;border-radius:20px;background:var(--surface);touch-action:pan-y}
+.week-slide{grid-area:1/1;display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);align-items:center;opacity:0;visibility:hidden;transform:translateX(28px);transition:opacity .45s,transform .45s,visibility 0s .45s}
+.week-slide.on{opacity:1;visibility:visible;transform:none;transition:opacity .45s,transform .45s}
 .week-art img{width:100%;aspect-ratio:1024/500;object-fit:cover}
-.week-info{display:flex;align-items:center;gap:16px;padding:16px 18px}
-.week-info strong{display:block;font:700 20px/1.25 var(--display)}
-.week-info em{display:block;font-style:normal;color:var(--muted);font-size:15px}
+.week-info{display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding:24px 32px}
+.week-name{display:flex;align-items:center;gap:16px}
+.week-name h3{margin:0;font:700 clamp(21px,1.9vw,26px)/1.2 var(--display)}
+.week-info p{margin:0}
+.week-tagline{font-weight:600}
+.week-text{display:-webkit-box;overflow:hidden;-webkit-box-orient:vertical;-webkit-line-clamp:5;color:var(--soft);font-size:15px;text-align:justify;hyphens:auto}
+.week-dots{display:flex;justify-content:center;gap:4px;margin-top:16px}
+.week-dots button{display:grid;place-items:center;width:32px;height:32px;padding:0;border:0;background:none;cursor:pointer}
+.week-dots button::before{content:"";width:12px;height:12px;border-radius:50%;background:#e0a526;opacity:.6;transition:transform .3s,opacity .3s}
+.week-dots button:hover::before{opacity:1}
+.week-dots button[aria-current]::before{transform:scale(1.65);background:#ffc83d;opacity:1}
 
 .catalogue{padding-bottom:84px}
 .catalogue-tools{display:flex;align-items:center;justify-content:space-between;gap:18px;margin:0 0 26px}
@@ -194,8 +200,9 @@ html{scroll-padding-top:84px}
 .section-head h2{font-size:27px}
 .week{padding-bottom:56px}
 .week-nav button{width:44px;height:44px}
-.week-track{gap:12px}
-.week-slide{flex-basis:88%}
+.week-slide{grid-template-columns:minmax(0,1fr);align-content:start;align-items:start}
+.week-info{gap:10px;padding:18px 18px 22px}
+.week-text{-webkit-line-clamp:6}
 .filter-list{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-16px;padding-inline:16px}
 .studio-games{grid-template-columns:1fr;gap:16px}
 .about-panel{padding:26px 22px}
@@ -217,4 +224,4 @@ html{scroll-padding-top:84px}
 .legal-page table{font-size:13px}
 .legal-page th,.legal-page td{padding:9px 8px}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.game-card-art img{transition:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.game-card-art img,.week-slide,.week-slide.on,.week-dots button::before{transition:none}}

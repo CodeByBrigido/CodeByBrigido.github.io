@@ -13,7 +13,7 @@ Official website for Brigido's Studio, published with GitHub Pages at https://co
 - `app-ads.txt`: AdMob authorised sellers file. Keep it at the site root.
 
 ## Games of the week
-`studio.js` picks six games at random from the week number, so everyone sees the same ones and they change by themselves every Monday. No job to run.
+`studio.js` picks six games at random from the week number, so everyone sees the same ones and they change by themselves every Monday. No job to run. The carousel shows one game at a time for 3 seconds, or 5 seconds after the visitor last touched it.
 
 ## Contact form
 Put the Web3Forms access key in `FORM_KEY` (top of `studio.js`). While it is empty, the form opens the visitor's email app instead.

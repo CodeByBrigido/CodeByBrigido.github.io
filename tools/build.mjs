@@ -63,7 +63,7 @@ const card = (g, base = '') => `<article class="game-card" data-category="${g.ca
 </article>`;
 
 const f = games.find(g => g.slug === featured);
-const slide = g => `<li class="week-slide" data-game="${g.slug}" hidden><a href="${g.slug}/"><span class="week-art">${cover(g, '', '(max-width:760px) 88vw, 620px')}</span><span class="week-info">${icon(g, '', 60)}<span><strong>${esc(g.title)}</strong><em>${esc(g.tagline)}</em></span></span></a></li>`;
+const slide = g => `<li class="week-slide" data-game="${g.slug}" data-title="${esc(g.title)}" hidden><a class="week-art" href="${g.slug}/" tabindex="-1" aria-hidden="true">${cover(g, '', '(max-width:900px) 92vw, 760px')}</a><div class="week-info"><div class="week-name">${icon(g, '', 64)}<div><span class="eyebrow">${esc(g.genre)}</span><h3>${esc(g.title)}</h3></div></div><p class="week-tagline">${esc(g.tagline)}</p><p class="week-text">${esc(g.description)}</p><a class="studio-button" href="${g.slug}/">See the game</a></div></li>`;
 
 const home = page({
   title: "Brigido's Studio — Mobile Games",
@@ -74,10 +74,11 @@ const home = page({
 <div class="studio-hero-copy"><span class="eyebrow">Independent mobile game studio</span><h1>Play beyond<br>the ordinary.</h1><p>Discover worlds to explore, challenges to master and new adventures made for your pocket.</p><div class="hero-actions"><a class="studio-button" href="#games">See all ${games.length} games</a><a class="ghost-button" href="contact.html">Talk to us</a></div></div>
 <div class="featured"><a class="featured-screen" href="${f.slug}/" aria-label="Featured game: ${esc(f.title)}"><video poster="assets/featured/${f.slug}.webp" width="540" height="960" muted loop playsinline autoplay preload="metadata" aria-hidden="true" tabindex="-1"><source src="assets/featured/${f.slug}.mp4" type="video/mp4"></video></a><div class="featured-info">${icon(f, '', 56)}<div><span class="eyebrow">Featured game</span><strong>${esc(f.title)}</strong></div></div><p>${esc(f.tagline)}</p>${store(f, 'store-link')}</div>
 </div></section>
-<section class="studio-wrap week" id="week" aria-labelledby="week-title"><div class="section-head"><div><h2 id="week-title">Games of the week</h2><p>A new selection every Monday.</p></div><div class="week-nav"><button type="button" data-week="-1" aria-label="Previous games">←</button><button type="button" data-week="1" aria-label="Next games">→</button></div></div>
-<ul class="week-track" tabindex="0" aria-label="Games of the week">
+<section class="studio-wrap week" id="week" aria-labelledby="week-title"><div class="section-head"><div><h2 id="week-title">Games of the week</h2><p>A new selection every Monday.</p></div><div class="week-nav"><button type="button" data-week="-1" aria-label="Previous game">←</button><button type="button" data-week="1" aria-label="Next game">→</button></div></div>
+<ul class="week-stage" aria-label="Games of the week">
 ${games.filter(g => g.art !== false).map(slide).join('\n')}
-</ul></section>
+</ul>
+<div class="week-dots"></div></section>
 <section class="studio-wrap catalogue" id="games"><div class="section-head"><div><h2>Explore our games</h2><p>Find your next favourite game.</p></div></div>
 <div class="catalogue-tools"><div class="filter-list" role="group" aria-label="Filter games">${categories.map(([c, n], i) => `<button class="filter-chip${i ? '' : ' active'}" type="button" data-filter="${c}" aria-pressed="${!i}">${n} <span>${c === 'all' ? games.length : games.filter(g => g.category === c).length}</span></button>`).join('')}</div><input id="game-search" class="game-search" type="search" placeholder="Search games" aria-label="Search games"></div>
 <div class="studio-games">

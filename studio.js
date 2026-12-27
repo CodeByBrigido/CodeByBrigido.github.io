@@ -21,30 +21,57 @@ function pickOfTheWeek(list, count, now = Date.now()) {
   return pool.slice(0, count);
 }
 
+// One game at a time: 3 seconds each, or 5 seconds after the visitor last touched the carousel.
+const WEEK_PACE = 3000;
+const WEEK_PACE_AFTER_TOUCH = 5000;
+
 function initWeek() {
-  const track = document.querySelector(".week-track");
-  if (!track) return;
-  const slides = [...track.children];
+  const stage = document.querySelector(".week-stage");
+  if (!stage) return;
+  const section = stage.closest("section");
+  const slides = [...stage.children];
   const chosen = pickOfTheWeek(slides, WEEK_SIZE);
   slides.filter(s => !chosen.includes(s)).forEach(s => s.remove());
-  chosen.forEach(s => { s.hidden = false; track.append(s); });
-  const step = () => chosen[0].getBoundingClientRect().width + parseFloat(getComputedStyle(track).columnGap || 0);
-  const move = dir => {
-    const end = track.scrollWidth - track.clientWidth;
-    const at = track.scrollLeft;
-    const left = dir > 0 && at >= end - 8 ? 0 : dir < 0 && at <= 8 ? end : at + dir * step();
-    track.scrollTo({ left, behavior: calm.matches ? "auto" : "smooth" });
-  };
-  const calm = matchMedia("(prefers-reduced-motion: reduce)");
-  document.querySelectorAll("[data-week]").forEach(b => b.addEventListener("click", () => { stop(); move(+b.dataset.week); }));
+  chosen.forEach(s => { s.hidden = false; stage.append(s); });
+  const dots = chosen.map((slide, i) => {
+    const dot = document.createElement("button");
+    dot.type = "button";
+    dot.setAttribute("aria-label", slide.dataset.title);
+    dot.addEventListener("click", () => { show(i); });
+    section.querySelector(".week-dots").append(dot);
+    return dot;
+  });
+  let at = 0;
   let timer = 0;
-  const stop = () => { clearInterval(timer); timer = -1; };
-  let paused = false;
-  const section = track.closest("section");
-  ["pointerenter", "focusin"].forEach(e => section.addEventListener(e, () => { paused = true; }));
-  ["pointerleave", "focusout"].forEach(e => section.addEventListener(e, () => { paused = false; }));
-  ["pointerdown", "wheel", "touchstart", "keydown"].forEach(e => track.addEventListener(e, stop, { passive: true }));
-  if (!calm.matches) timer = setInterval(() => { if (!paused && !document.hidden) move(1); }, 5000);
+  let inView = true;
+  const show = i => {
+    at = (i + chosen.length) % chosen.length;
+    chosen.forEach((s, n) => { s.classList.toggle("on", n === at); s.inert = n !== at; });
+    dots.forEach((d, n) => n === at ? d.setAttribute("aria-current", "true") : d.removeAttribute("aria-current"));
+  };
+  const wait = ms => {
+    clearTimeout(timer);
+    timer = setTimeout(() => { if (inView && !document.hidden) show(at + 1); wait(WEEK_PACE); }, ms);
+  };
+  const touched = () => wait(WEEK_PACE_AFTER_TOUCH);
+  section.querySelectorAll("[data-week]").forEach(b => b.addEventListener("click", () => show(at + +b.dataset.week)));
+  ["click", "pointerdown", "pointermove", "touchmove", "wheel", "keydown", "focusin"].forEach(e => section.addEventListener(e, touched, { passive: true }));
+  section.addEventListener("keydown", e => {
+    if (e.key === "ArrowRight") show(at + 1);
+    if (e.key === "ArrowLeft") show(at - 1);
+  });
+  let from = null;
+  stage.addEventListener("touchstart", e => { from = e.touches[0]; }, { passive: true });
+  stage.addEventListener("touchend", e => {
+    if (!from) return;
+    const x = e.changedTouches[0].clientX - from.clientX;
+    const y = e.changedTouches[0].clientY - from.clientY;
+    from = null;
+    if (Math.abs(x) > 40 && Math.abs(x) > Math.abs(y)) show(at + (x < 0 ? 1 : -1));
+  }, { passive: true });
+  new IntersectionObserver(([e]) => { inView = e.isIntersecting; }).observe(section);
+  show(0);
+  wait(WEEK_PACE);
 }
 
 function initCatalogue() {
