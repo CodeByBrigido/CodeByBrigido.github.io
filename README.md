@@ -4,7 +4,7 @@ Official website for Brigido's Studio, published with GitHub Pages at https://co
 
 ## Structure
 - `tools/games.json`: every game (title, texts, category, Android package) and which one is featured. **Edit this, not the pages.**
-- `tools/build.mjs`: writes `index.html`, `contact.html`, `sitemap.xml` and every `<game>/index.html`. Run `node tools/build.mjs` after any change.
+- `tools/build.mjs`: writes `index.html`, `about.html`, `contact.html`, `sitemap.xml` and every `<game>/index.html`. Run `node tools/build.mjs` after any change.
 - `studio.css` and `studio.js`: styles, catalogue filters, games of the week and contact form.
 - `assets/games/<slug>/`: `feature.webp` (1024x500), `feature-640.webp`, `icon.webp` (192x192) and `shot-1.webp` to `shot-8.webp` (540x960), taken from the store art of each game.
 - `assets/featured/<slug>.mp4` and `.webp`: silent gameplay loop (540x960) and its poster for the featured game.

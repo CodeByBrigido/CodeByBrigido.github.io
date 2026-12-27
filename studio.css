@@ -9,7 +9,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 h1,h2,h3{text-wrap:balance}
 /* Running text of several lines is justified; hyphens avoid wide gaps between words. */
-.studio-hero-copy p,.detail-content p,.about-panel p,.contact-intro p,.legal-page p,.legal-page li{text-align:justify;hyphens:auto}
+.studio-hero-copy p,.detail-content p,.about-panel p,.contact-intro p,.about-copy p,.legal-page p,.legal-page li{text-align:justify;hyphens:auto}
 .studio-wrap{width:min(var(--max),calc(100% - 64px));margin-inline:auto}
 .skip-link{position:absolute;left:16px;top:-60px;z-index:30;padding:10px 16px;background:var(--accent);color:#10130c;font-weight:700;border-radius:6px}
 .skip-link:focus{top:16px}
@@ -132,6 +132,12 @@ h1,h2,h3{text-wrap:balance}
 .gallery img{flex:none;width:auto;height:min(600px,76vh);aspect-ratio:9/16}
 .more-games{padding-top:60px}
 
+.about-page{display:grid;grid-template-columns:1fr 1fr;gap:64px;padding:56px 0 90px;align-items:center}
+.about-copy h1{font:700 clamp(36px,4.2vw,54px)/1.08 var(--display);letter-spacing:-.035em;margin:0 0 22px}
+.about-copy p{margin:0 0 18px;color:var(--soft);font-size:17px;line-height:1.7}
+.about-copy .studio-button{margin-top:10px}
+.about-photo{display:block;width:100%;height:auto;border-radius:20px}
+.about-panel .text-link{display:inline-block;margin-top:14px}
 .contact-page{display:grid;grid-template-columns:.8fr 1.2fr;gap:72px;padding:64px 0 100px;align-items:start}
 .contact-intro h1{font:700 clamp(40px,5vw,60px)/1.05 var(--display);letter-spacing:-.035em;margin:0 0 16px}
 .contact-intro p{margin:0;color:var(--soft);font-size:18px;max-width:42ch}
@@ -176,7 +182,7 @@ h1,h2,h3{text-wrap:balance}
 .game-search{width:100%}
 .detail-content{gap:40px}
 .detail-hero{grid-template-columns:1fr}
-.contact-page{gap:44px}
+.contact-page,.about-page{gap:44px}
 }
 @media(max-width:760px){
 html{scroll-padding-top:84px}
@@ -185,7 +191,6 @@ html{scroll-padding-top:84px}
 .studio-brand{font-size:15px;gap:9px}
 .studio-brand img{width:36px;height:36px}
 .studio-links{gap:14px}
-.nav-extra{display:none}
 .studio-contact{padding:7px 12px}
 .studio-hero{padding:16px 0 52px}
 .studio-hero-card{grid-template-columns:1fr;padding:26px 22px 24px;gap:24px}
@@ -218,7 +223,8 @@ html{scroll-padding-top:84px}
 .detail-content{grid-template-columns:1fr;gap:34px;padding:36px 2px}
 .gallery{margin-inline:-16px;border-radius:0}
 .gallery img{height:min(480px,70vh)}
-.contact-page{grid-template-columns:1fr;gap:28px;padding:36px 0 70px}
+.contact-page,.about-page{grid-template-columns:1fr;gap:28px;padding:36px 0 70px}
+.about-photo{order:-1}
 .contact-form{grid-template-columns:1fr;padding:20px}
 .legal-page{padding:36px 0 70px}
 .legal-page table{font-size:13px}

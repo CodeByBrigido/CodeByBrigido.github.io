@@ -38,11 +38,11 @@ const page = ({ base = '', title, description, url, image, body, extra = '' }) =
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
-<header class="studio-header"><div class="studio-wrap studio-nav"><a class="studio-brand" href="${base || './'}"><img src="${base}logo.svg" alt="" width="42" height="42"><span>BRIGIDO'S STUDIO</span></a><nav class="studio-links" aria-label="Main"><a class="nav-extra" href="${base || './'}#about">About</a><a class="studio-contact" href="${base}contact.html">Contact</a></nav></div></header>
+<header class="studio-header"><div class="studio-wrap studio-nav"><a class="studio-brand" href="${base || './'}"><img src="${base}logo.svg" alt="" width="42" height="42"><span>BRIGIDO'S STUDIO</span></a><nav class="studio-links" aria-label="Main"><a href="${base}about.html">About</a><a class="studio-contact" href="${base}contact.html">Contact</a></nav></div></header>
 <main id="main">
 ${body}
 </main>
-<footer class="studio-footer"><div class="studio-wrap studio-footer-inner"><span>© 2026 Brigido's Studio. All rights reserved.</span><div class="studio-footer-links"><a href="${base}privacy-policy.html">Privacy Policy</a><a href="${base}terms.html">Terms of Use</a><a href="${base}contact.html">Contact</a></div></div></footer>
+<footer class="studio-footer"><div class="studio-wrap studio-footer-inner"><span>© 2026 Brigido's Studio. All rights reserved.</span><div class="studio-footer-links"><a href="${base}about.html">About</a><a href="${base}privacy-policy.html">Privacy Policy</a><a href="${base}terms.html">Terms of Use</a><a href="${base}contact.html">Contact</a></div></div></footer>
 </body>
 </html>
 `;
@@ -84,7 +84,7 @@ ${games.filter(g => g.art !== false).map(slide).join('\n')}
 <div class="studio-games">
 ${games.map(g => card(g)).join('\n')}
 </div><p class="no-results" role="status" hidden>No games found. Try another name or category.</p></section>
-<section class="studio-wrap studio-about" id="about"><div class="about-panel"><h2>Made to be played.</h2><p>Brigido's Studio is an independent game studio creating mobile experiences across action, strategy, puzzles and simulation. Different worlds, one goal: make every play session count.</p></div></section>`,
+<section class="studio-wrap studio-about" id="about"><div class="about-panel"><h2>Made to be played.</h2><p>Brigido's Studio is an independent game studio creating mobile experiences across action, strategy, puzzles and simulation. Different worlds, one goal: make every play session count.</p><a class="text-link" href="about.html">More about the studio</a></div></section>`,
 });
 
 const detail = (g, i) => {
@@ -120,8 +120,19 @@ const contact = page({
 </form></div>`,
 });
 
+const about = page({
+  title: "About | Brigido's Studio", description: "Meet Brigido's Studio, an independent studio making mobile games across action, strategy, puzzles and simulation.", url: 'about.html', image: 'assets/about.webp',
+  body: `<div class="studio-wrap about-page"><div class="about-copy"><h1>A studio made of many worlds</h1>
+<p>Brigido's Studio is an independent company that creates mobile games. We take each idea from the first sketch to the version you install: the rules, the characters, the levels, the sound and all the small details that make a game feel right in your hands. Our catalogue already brings together ${games.length} titles, and each one was born with its own look, its own pace and its own reason to be played.</p>
+<p>We do not believe in a single formula. Some of our games are about quick reflexes, such as runners and action roguelites. Others ask for a plan, such as tower defense and strategy battles. There are also puzzles for a short break, cozy farms to look after and idle worlds that keep growing while you are away. This variety is a choice: it lets us learn from every genre and bring the best of each one to the next project.</p>
+<p>What connects all of them is respect for the player. We want games that are simple to start, deep enough to keep you curious and comfortable on the phone you already have. We also prepare our games in around 20 languages, so more people can play in their own. We keep improving each title with new versions, and new worlds are already on the way.</p>
+<a class="studio-button" href="./#games">Explore our games</a></div>
+<img class="about-photo" src="assets/about.webp" width="1288" height="1272" alt="Artwork from eight games made by Brigido's Studio"></div>`,
+});
+
 fs.writeFileSync(path.join(root, 'index.html'), home);
+fs.writeFileSync(path.join(root, 'about.html'), about);
 fs.writeFileSync(path.join(root, 'contact.html'), contact);
 games.forEach((g, i) => { fs.mkdirSync(path.join(root, g.slug), { recursive: true }); fs.writeFileSync(path.join(root, g.slug, 'index.html'), detail(g, i)); });
-fs.writeFileSync(path.join(root, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${['', 'contact.html', 'privacy-policy.html', 'terms.html', ...games.map(g => g.slug + '/')].map(u => `<url><loc>${site}${u}</loc></url>`).join('\n')}\n</urlset>\n`);
-console.log(`Built the home, contact and ${games.length} game pages.`);
+fs.writeFileSync(path.join(root, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${['', 'about.html', 'contact.html', 'privacy-policy.html', 'terms.html', ...games.map(g => g.slug + '/')].map(u => `<url><loc>${site}${u}</loc></url>`).join('\n')}\n</urlset>\n`);
+console.log(`Built the home, about, contact and ${games.length} game pages.`);
