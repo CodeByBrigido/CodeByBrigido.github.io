@@ -1,4 +1,4 @@
-# Brigido's Studio — public website
+# Brigido's Studio: public website
 
 Official website for Brigido's Studio, published with GitHub Pages at https://codebybrigido.github.io/.
 

@@ -38,7 +38,7 @@ const page = ({ base = '', title, description, url, image, body, extra = '' }) =
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
-<header class="studio-header"><div class="studio-wrap studio-nav"><a class="studio-brand" href="${base || './'}"><img src="${base}logo.svg" alt="" width="42" height="42"><span>BRIGIDO'S STUDIO</span></a><nav class="studio-links" aria-label="Main"><a href="${base || './'}#games">Games</a><a class="nav-extra" href="${base || './'}#week">This week</a><a class="nav-extra" href="${base || './'}#about">About</a><a class="studio-contact" href="${base}contact.html">Contact</a></nav></div></header>
+<header class="studio-header"><div class="studio-wrap studio-nav"><a class="studio-brand" href="${base || './'}"><img src="${base}logo.svg" alt="" width="42" height="42"><span>BRIGIDO'S STUDIO</span></a><nav class="studio-links" aria-label="Main"><a class="nav-extra" href="${base || './'}#about">About</a><a class="studio-contact" href="${base}contact.html">Contact</a></nav></div></header>
 <main id="main">
 ${body}
 </main>
@@ -66,7 +66,7 @@ const f = games.find(g => g.slug === featured);
 const slide = g => `<li class="week-slide" data-game="${g.slug}" data-title="${esc(g.title)}" hidden><a class="week-art" href="${g.slug}/" tabindex="-1" aria-hidden="true">${cover(g, '', '(max-width:900px) 92vw, 760px')}</a><div class="week-info"><div class="week-name">${icon(g, '', 64)}<div><span class="eyebrow">${esc(g.genre)}</span><h3>${esc(g.title)}</h3></div></div><p class="week-tagline">${esc(g.tagline)}</p><p class="week-text">${esc(g.description)}</p><a class="studio-button" href="${g.slug}/">See the game</a></div></li>`;
 
 const home = page({
-  title: "Brigido's Studio — Mobile Games",
+  title: "Brigido's Studio | Mobile Games",
   description: "Discover mobile games from Brigido's Studio. Action, strategy, puzzles and more.",
   url: '', image: `${art(f)}/feature.webp`,
   extra: '\n<meta name="google-site-verification" content="mzAdNl_vtLIIhWxTJU0P6QDfTP265fbM0Km7Y1j4BDg">\n<meta name="google-site-verification" content="Y52cpdAhXi_8ckN-PgcU3Zd75BWLeugkWNGnCHrNAxw">',
@@ -93,7 +93,7 @@ const detail = (g, i) => {
   const rest = games.filter(x => x !== g);
   const more = [...rest.filter(x => x.category === g.category), ...rest.slice(i), ...rest].filter((x, n, a) => a.indexOf(x) === n).slice(0, 3);
   return page({
-    base, title: `${g.title} — Brigido's Studio`, description: `${g.tagline} ${g.description}`.slice(0, 155).replace(/\s+\S*$/, '…'), url: `${g.slug}/`, image: g.art === false ? '' : `${art(g)}/feature.webp`,
+    base, title: `${g.title} | Brigido's Studio`, description: `${g.tagline} ${g.description}`.slice(0, 155).replace(/\s+\S*$/, '…'), url: `${g.slug}/`, image: g.art === false ? '' : `${art(g)}/feature.webp`,
     body: `<div class="studio-wrap detail-page"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../">Home</a><span>/</span><a href="../#games">Games</a><span>/</span><span aria-current="page">${esc(g.title)}</span></nav>
 <section class="detail-hero${g.art === false ? ' no-art' : ''}">${g.art === false ? '' : `<div class="detail-art">${cover(g, base, '(max-width:760px) 100vw, 1280px', false)}</div>`}
 <div class="detail-bar">${icon(g, base, 112).replace('loading="lazy"', '')}<div class="detail-copy"><span class="eyebrow">${esc(g.genre)}</span><h1 class="detail-title">${esc(g.title)}</h1><p>${esc(g.tagline)}</p></div>${g.onPlay ? store(g, 'studio-button') : store(g)}</div></section>
@@ -106,13 +106,13 @@ ${more.map(x => card(x, base)).join('\n')}
 };
 
 const contact = page({
-  title: "Contact — Brigido's Studio", description: "Send a message to Brigido's Studio about our games, support or partnerships.", url: 'contact.html',
+  title: "Contact | Brigido's Studio", description: "Send a message to Brigido's Studio about our games, support or partnerships.", url: 'contact.html',
   body: `<div class="studio-wrap contact-page"><div class="contact-intro"><h1>Talk to us</h1><p>Found a bug, have an idea or want to work together? Write here and the reply goes to your email.</p></div>
 <form id="contact-form" class="contact-form" novalidate>
 <label for="c-name">Name<input id="c-name" name="name" autocomplete="name" maxlength="80" required></label>
 <label for="c-email">Your email<input id="c-email" name="email" type="email" autocomplete="email" maxlength="120" required></label>
-<label for="c-game">Game<select id="c-game" name="game"><option>General question</option>${games.map(g => `<option>${esc(g.title)}</option>`).join('')}</select></label>
-<label for="c-message">Message<textarea id="c-message" name="message" rows="7" maxlength="3000" required></textarea></label>
+<label for="c-topic">Topic<select id="c-topic" name="topic">${['General question', 'Billing and purchases', 'Bug or technical problem', 'Account and saved progress', 'Business and partnerships'].map(t => `<option>${t}</option>`).join('')}</select></label>
+<label for="c-message">Message<textarea placeholder="If it is about a game, tell us which one." id="c-message" name="message" rows="7" maxlength="3000" required></textarea></label>
 <input class="trap" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
 <button class="studio-button" type="submit">Send message</button>
 <p class="form-status" role="status" aria-live="polite"></p>

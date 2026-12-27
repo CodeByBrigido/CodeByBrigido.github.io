@@ -119,7 +119,7 @@ function initContact() {
     if (bad) { say(bad.type === "email" && bad.value ? "Check the email address." : "Fill in your name, email and message.", "error"); bad.focus(); return; }
     const data = Object.fromEntries(new FormData(form));
     if (data.botcheck) return;
-    const subject = `[Site] ${data.game}: ${data.name}`;
+    const subject = `[Site] ${data.topic}: ${data.name}`;
     if (!FORM_KEY) {
       location.href = `mailto:${FORM_INBOX}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(data.message)}`;
       say("Your email app opened with the message ready. Just press send there.", "ok");
