@@ -128,7 +128,7 @@ function initContact() {
     button.disabled = true;
     say("Sending…", "");
     try {
-      const reply = await fetch("https://api.web3forms.com/submit", { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify({ ...data, access_key: FORM_KEY, subject, from_name: "Brigido's Studio site", replyto: data.email }) });
+      const reply = await fetch("https://api.web3forms.com/submit", { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify({ ...data, access_key: FORM_KEY, subject, from_name: "Brigido Studio Games site", replyto: data.email }) });
       if (!(await reply.json()).success) throw new Error("refused");
       form.reset();
       form.classList.remove("checked");

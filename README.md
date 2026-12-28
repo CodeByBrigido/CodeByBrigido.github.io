@@ -1,6 +1,6 @@
-# Brigido's Studio: public website
+# Brigido Studio Games: public website
 
-Official website for Brigido's Studio, published with GitHub Pages at https://codebybrigido.github.io/.
+Official website for Brigido Studio Games, published with GitHub Pages at https://codebybrigido.github.io/.
 
 ## Structure
 - `tools/games.json`: every game (title, texts, category, Android package) and which one is featured. **Edit this, not the pages.**

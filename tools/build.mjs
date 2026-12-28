@@ -38,11 +38,11 @@ const page = ({ base = '', title, description, url, image, body, extra = '' }) =
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
-<header class="studio-header"><div class="studio-wrap studio-nav"><a class="studio-brand" href="${base || './'}"><img src="${base}logo.svg" alt="" width="42" height="42"><span>BRIGIDO'S STUDIO</span></a><nav class="studio-links" aria-label="Main"><a href="${base}about.html">About</a><a class="studio-contact" href="${base}contact.html">Contact</a></nav></div></header>
+<header class="studio-header"><div class="studio-wrap studio-nav"><a class="studio-brand" href="${base || './'}"><img src="${base}logo.svg" alt="" width="42" height="42"><span>BRIGIDO STUDIO GAMES</span></a><nav class="studio-links" aria-label="Main"><a href="${base}about.html">About</a><a class="studio-contact" href="${base}contact.html">Contact</a></nav></div></header>
 <main id="main">
 ${body}
 </main>
-<footer class="studio-footer"><div class="studio-wrap studio-footer-inner"><span>© 2026 Brigido's Studio. All rights reserved.</span><div class="studio-footer-links"><a href="${base}about.html">About</a><a href="${base}privacy-policy.html">Privacy Policy</a><a href="${base}terms.html">Terms of Use</a><a href="${base}contact.html">Contact</a></div></div></footer>
+<footer class="studio-footer"><div class="studio-wrap studio-footer-inner"><span>© 2026 Brigido Studio Games. All rights reserved.</span><div class="studio-footer-links"><a href="${base}about.html">About</a><a href="${base}privacy-policy.html">Privacy Policy</a><a href="${base}terms.html">Terms of Use</a><a href="${base}contact.html">Contact</a></div></div></footer>
 </body>
 </html>
 `;
@@ -66,8 +66,8 @@ const f = games.find(g => g.slug === featured);
 const slide = g => `<li class="week-slide" data-game="${g.slug}" data-title="${esc(g.title)}" hidden><a class="week-art" href="${g.slug}/" tabindex="-1" aria-hidden="true">${cover(g, '', '(max-width:900px) 92vw, 760px')}</a><div class="week-info"><div class="week-name">${icon(g, '', 64)}<div><span class="eyebrow">${esc(g.genre)}</span><h3>${esc(g.title)}</h3></div></div><p class="week-tagline">${esc(g.tagline)}</p><p class="week-text">${esc(g.description)}</p><a class="studio-button" href="${g.slug}/">See the game</a></div></li>`;
 
 const home = page({
-  title: "Brigido's Studio | Mobile Games",
-  description: "Discover mobile games from Brigido's Studio. Action, strategy, puzzles and more.",
+  title: "Brigido Studio Games | Mobile Games",
+  description: "Discover mobile games from Brigido Studio Games. Action, strategy, puzzles and more.",
   url: '', image: `${art(f)}/feature.webp`,
   extra: '\n<meta name="google-site-verification" content="mzAdNl_vtLIIhWxTJU0P6QDfTP265fbM0Km7Y1j4BDg">\n<meta name="google-site-verification" content="Y52cpdAhXi_8ckN-PgcU3Zd75BWLeugkWNGnCHrNAxw">',
   body: `<section class="studio-wrap studio-hero"><div class="studio-hero-card" style="--hero-art:url('${art(f)}/feature.webp')">
@@ -84,7 +84,7 @@ ${games.filter(g => g.art !== false).map(slide).join('\n')}
 <div class="studio-games">
 ${games.map(g => card(g)).join('\n')}
 </div><p class="no-results" role="status" hidden>No games found. Try another name or category.</p></section>
-<section class="studio-wrap studio-about" id="about"><div class="about-panel"><h2>Made to be played.</h2><p>Brigido's Studio is an independent game studio creating mobile experiences across action, strategy, puzzles and simulation. Different worlds, one goal: make every play session count.</p><a class="text-link" href="about.html">More about the studio</a></div></section>`,
+<section class="studio-wrap studio-about" id="about"><div class="about-panel"><h2>Made to be played.</h2><p>Brigido Studio Games is an independent game studio creating mobile experiences across action, strategy, puzzles and simulation. Different worlds, one goal: make every play session count.</p><a class="text-link" href="about.html">More about the studio</a></div></section>`,
 });
 
 const detail = (g, i) => {
@@ -93,7 +93,7 @@ const detail = (g, i) => {
   const rest = games.filter(x => x !== g);
   const more = [...rest.filter(x => x.category === g.category), ...rest.slice(i), ...rest].filter((x, n, a) => a.indexOf(x) === n).slice(0, 3);
   return page({
-    base, title: `${g.title} | Brigido's Studio`, description: `${g.tagline} ${g.description}`.slice(0, 155).replace(/\s+\S*$/, '…'), url: `${g.slug}/`, image: g.art === false ? '' : `${art(g)}/feature.webp`,
+    base, title: `${g.title} | Brigido Studio Games`, description: `${g.tagline} ${g.description}`.slice(0, 155).replace(/\s+\S*$/, '…'), url: `${g.slug}/`, image: g.art === false ? '' : `${art(g)}/feature.webp`,
     body: `<div class="studio-wrap detail-page"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../">Home</a><span>/</span><a href="../#games">Games</a><span>/</span><span aria-current="page">${esc(g.title)}</span></nav>
 <section class="detail-hero${g.art === false ? ' no-art' : ''}">${g.art === false ? '' : `<div class="detail-art">${cover(g, base, '(max-width:760px) 100vw, 1280px', false)}</div>`}
 <div class="detail-bar">${icon(g, base, 112).replace('loading="lazy"', '')}<div class="detail-copy"><span class="eyebrow">${esc(g.genre)}</span><h1 class="detail-title">${esc(g.title)}</h1><p>${esc(g.tagline)}</p></div>${g.onPlay ? store(g, 'studio-button') : store(g)}</div></section>
@@ -106,7 +106,7 @@ ${more.map(x => card(x, base)).join('\n')}
 };
 
 const contact = page({
-  title: "Contact | Brigido's Studio", description: "Send a message to Brigido's Studio about our games, support or partnerships.", url: 'contact.html',
+  title: "Contact | Brigido Studio Games", description: "Send a message to Brigido Studio Games about our games, support or partnerships.", url: 'contact.html',
   body: `<div class="studio-wrap contact-page"><div class="contact-intro"><h1>Talk to us</h1><p>Found a bug, have an idea or want to work together? Write here and the reply goes to your email.</p></div>
 <form id="contact-form" class="contact-form" novalidate>
 <label for="c-name">Name<input id="c-name" name="name" autocomplete="name" maxlength="80" required></label>
@@ -121,13 +121,13 @@ const contact = page({
 });
 
 const about = page({
-  title: "About | Brigido's Studio", description: "Meet Brigido's Studio, an independent studio making mobile games across action, strategy, puzzles and simulation.", url: 'about.html', image: 'assets/about.webp',
+  title: "About | Brigido Studio Games", description: "Meet Brigido Studio Games, an independent studio making mobile games across action, strategy, puzzles and simulation.", url: 'about.html', image: 'assets/about.webp',
   body: `<div class="studio-wrap about-page"><div class="about-copy"><h1>A studio made of many worlds</h1>
-<p>Brigido's Studio is an independent company that creates mobile games. We take each idea from the first sketch to the version you install: the rules, the characters, the levels, the sound and all the small details that make a game feel right in your hands. Our catalogue already brings together ${games.length} titles, and each one was born with its own look, its own pace and its own reason to be played.</p>
+<p>Brigido Studio Games is an independent company that creates mobile games. We take each idea from the first sketch to the version you install: the rules, the characters, the levels, the sound and all the small details that make a game feel right in your hands. Our catalogue already brings together ${games.length} titles, and each one was born with its own look, its own pace and its own reason to be played.</p>
 <p>We do not believe in a single formula. Some of our games are about quick reflexes, such as runners and action roguelites. Others ask for a plan, such as tower defense and strategy battles. There are also puzzles for a short break, cozy farms to look after and idle worlds that keep growing while you are away. This variety is a choice: it lets us learn from every genre and bring the best of each one to the next project.</p>
 <p>What connects all of them is respect for the player. We want games that are simple to start, deep enough to keep you curious and comfortable on the phone you already have. We also prepare our games in around 20 languages, so more people can play in their own. We keep improving each title with new versions, and new worlds are already on the way.</p>
 <a class="studio-button" href="./#games">Explore our games</a></div>
-<img class="about-photo" src="assets/about.webp" width="1288" height="1272" alt="Artwork from eight games made by Brigido's Studio"></div>`,
+<img class="about-photo" src="assets/about.webp" width="1288" height="1272" alt="Artwork from eight games made by Brigido Studio Games"></div>`,
 });
 
 fs.writeFileSync(path.join(root, 'index.html'), home);

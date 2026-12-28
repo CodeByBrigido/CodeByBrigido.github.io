@@ -230,4 +230,8 @@ html{scroll-padding-top:84px}
 .legal-page table{font-size:13px}
 .legal-page th,.legal-page td{padding:9px 8px}
 }
+@media(max-width:430px){
+.studio-brand{white-space:normal;line-height:1.1;font-size:14px}
+.studio-brand span{width:min-content;min-width:9.2em}
+}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.game-card-art img,.week-slide,.week-slide.on,.week-dots button::before{transition:none}}
